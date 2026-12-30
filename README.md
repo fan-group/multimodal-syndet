@@ -1,6 +1,6 @@
 # 🚀 Multimodal-SynDet: Modular Embedding & Classification Pipeline
 
-Implementation code for **Pretrained Image Encoders of Vision-Language and Multimodal Models: An Evaluation on Synthetic Facial Image Detection**(https://link.springer.com/chapter/10.1007/978-3-032-39379-1_42)
+Implementation code for **[Pretrained Image Encoders of Vision-Language and Multimodal Models: An Evaluation on Synthetic Facial Image Detection](https://link.springer.com/chapter/10.1007/978-3-032-39379-1_42)**
 
 ## ℹ️ Overview
 This project leverages image encoders of state-of-the-art Vision-Language (VLM) and Multimodal (MM) Models for accurate, efficient synthetic facial image detection.  A simple linear classifier is trained on sample embeddings extracted from the pretrained image encoder.  
