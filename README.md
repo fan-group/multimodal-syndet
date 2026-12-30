@@ -61,15 +61,6 @@ python cross_domain.py \
 
 - idefics9b **[OBELICS](https://arxiv.org/abs/2306.16527)**
 
-## 📚 References
-
-### Inspired By 
-* **[Multimodal-Probes](https://github.com/peterhan91/Multimodal-Probes)** 
-* **[UniversalFakeDetect](https://github.com/WisconsinAIVision/UniversalFakeDetect)**
-* **[LVLM-DFD](https://github.com/botianzhe/LVLM-DFD)** 
-### Dataset
-* **[DiffusionFace](https://github.com/Rapisurazurite/DiffFace)** – Source for real and synthetic images.
-
 ## Citation 
 
 If you find this code or our findings useful in your work, please consider citing our paper:
@@ -90,3 +81,12 @@ pages="623--637",
 isbn="978-3-032-39379-1"
 }
 ```
+
+## 📚 References
+
+### Inspired By 
+* **[Multimodal-Probes](https://github.com/peterhan91/Multimodal-Probes)** 
+* **[UniversalFakeDetect](https://github.com/WisconsinAIVision/UniversalFakeDetect)**
+* **[LVLM-DFD](https://github.com/botianzhe/LVLM-DFD)** 
+### Dataset
+* **[DiffusionFace](https://github.com/Rapisurazurite/DiffFace)** – Source for real and synthetic images.
