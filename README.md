@@ -67,6 +67,26 @@ python cross_domain.py \
 * **[Multimodal-Probes](https://github.com/peterhan91/Multimodal-Probes)** 
 * **[UniversalFakeDetect](https://github.com/WisconsinAIVision/UniversalFakeDetect)**
 * **[LVLM-DFD](https://github.com/botianzhe/LVLM-DFD)** 
-
 ### Dataset
 * **[DiffusionFace](https://github.com/Rapisurazurite/DiffFace)** – Source for real and synthetic images.
+
+## Citation 
+
+If you find this code or our findings useful in your work, please consider citing our paper:
+
+```bibtex
+@InProceedings{10.1007/978-3-032-39379-1_42,
+author="Fan, Liyue
+and Roberson, Joseph",
+editor="Sintorn, Ida-Maria
+and Pal, Umapada
+and Lu, Shijian",
+title="Pretrained Image Encoders of Vision-Language and Multimodal Models: An Evaluation on Synthetic Facial Image Detection",
+booktitle="Pattern Recognition. ICPR 2026 International Workshops",
+year="2027",
+publisher="Springer Nature Switzerland",
+address="Cham",
+pages="623--637",
+isbn="978-3-032-39379-1"
+}
+```
